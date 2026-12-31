@@ -1,29 +1,232 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
-    <head>
-        <title>CLARIN-NL</title>
-        <link rel="stylesheet" href="CLARIN-NL-style.css" />
-                <link href='https://fonts.googleapis.com/css?family=Source Sans 3' rel='stylesheet' />
 
-    </head>
-    <body>
+<!DOCTYPE html>
+<html lang="en" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="shortcut icon" href="sites/default/files/favicon.ico" type="image/vnd.microsoft.icon" />
+  <title>CLARIN-NL | CLARIN-NL</title>
+  <style type="text/css" media="all">@import url("modules/system/system.base-p83p0p.css");
+@import url("modules/system/system.messages-p83p0p.css");
+</style>
+<style type="text/css" media="all">@import url("sites/all/modules/date/date_api/date-p83p0p.css");
+@import url("sites/all/modules/logintoboggan/logintoboggan-p83p0p.css");
+@import url("sites/all/modules/mollom/mollom-p83p0p.css");
+@import url("sites/all/modules/openscience/openscience_ui/openscience_ui.theme-p83p0p.css");
+@import url("sites/all/modules/views/css/views-p83p0p.css");
+@import url("sites/all/modules/media/modules/media_wysiwyg/css/media_wysiwyg.base-p83p0p.css");
+</style>
+<style type="text/css" media="all">@import url("sites/all/themes/ice/styling/css/ice.reset-p83p0p.css");
+@import url("sites/all/modules/colorbox/styles/default/colorbox_style-p83p0p.css");
+@import url("sites/all/modules/ctools/css/ctools-p83p0p.css");
+@import url("sites/all/modules/lexicon/css/lexicon-p83p0p.css");
+@import url("sites/all/themes/ice/styling/css/ice.base-p83p0p.css");
+</style>
+<style type="text/css" media="all">@import url("sites/all/themes/clarin_nl/styling/css/style-p83p0p.css");
+@import url("sites/all/themes/clarin_nl/scripts/vendor/sooperfish/sooperfish-p83p0p.css");
+</style>
+  <link rel="stylesheet" href="sites/all/themes/clarin_nl/styling/fonts/css/fontello.css">
+  <script type="text/javascript" src="misc/jquery-v=1.4.4.js"></script>
+<script type="text/javascript" src="misc/jquery.once-v=1.2.js"></script>
+<script type="text/javascript" src="misc/drupal-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/libraries/colorbox/jquery.colorbox-min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/modules/colorbox/js/colorbox-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/modules/colorbox/styles/default/colorbox_style-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/libraries/timeago/jquery.timeago-p83p0p.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery(document).ready(function () { jQuery.get("/twitter_pull_lazy/QENMQVJJTkVSSUM%3D--3", function(data) { jQuery("#twitter-pull-lazy-5ae9adfadf1d6").html(data).removeClass("throbber"); }); });
+//--><!]]>
+</script>
+<script type="text/javascript" src="sites/all/modules/google_analytics/googleanalytics-p83p0p.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,"script","https://www.google-analytics.com/analytics.js","ga");ga("create", "UA-29093428-3", {"cookieDomain":"auto"});ga("send", "pageview");
+//--><!]]>
+</script>
+<script type="text/javascript" src="sites/all/modules/timeago/timeago-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/vendor/html5-3.6-respond-1.1.0.min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/vendor/Hyphenator.min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/vendor/jQuery.equalHeights.min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/vendor/selectivizr-min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/vendor/flexslider/jquery.flexslider-min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/vendor/sooperfish/jquery.sooperfish.min-p83p0p.js"></script>
+<script type="text/javascript" src="sites/all/themes/clarin_nl/scripts/main-p83p0p.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"clarin_nl","theme_token":"GicPi3FniPyM6qTJ0PSW0l3QUX-talFBKKmgEPVGYOY","js":{"misc\/jquery.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"sites\/all\/libraries\/colorbox\/jquery.colorbox-min.js":1,"sites\/all\/modules\/colorbox\/js\/colorbox.js":1,"sites\/all\/modules\/colorbox\/styles\/default\/colorbox_style.js":1,"sites\/all\/libraries\/timeago\/jquery.timeago.js":1,"0":1,"sites\/all\/modules\/google_analytics\/googleanalytics.js":1,"1":1,"sites\/all\/modules\/timeago\/timeago.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/html5-3.6-respond-1.1.0.min.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/Hyphenator.min.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/jQuery.equalHeights.min.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/selectivizr-min.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/flexslider\/jquery.flexslider-min.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/sooperfish\/jquery.sooperfish.min.js":1,"sites\/all\/themes\/clarin_nl\/scripts\/main.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"modules\/comment\/comment.css":1,"sites\/all\/modules\/date\/date_api\/date.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"sites\/all\/modules\/mollom\/mollom.css":1,"modules\/node\/node.css":1,"sites\/all\/modules\/openscience\/openscience_ui\/openscience_ui.theme.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/media\/modules\/media_wysiwyg\/css\/media_wysiwyg.base.css":1,"sites\/all\/themes\/ice\/styling\/css\/ice.reset.css":1,"sites\/all\/modules\/colorbox\/styles\/default\/colorbox_style.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/lexicon\/css\/lexicon.css":1,"sites\/all\/modules\/twitter_pull\/twitter-pull-listing.css":1,"sites\/all\/themes\/ice\/styling\/css\/ice.base.css":1,"sites\/all\/themes\/ice\/remove\/twitter-pull-listing.css":1,"sites\/all\/themes\/ice\/remove\/quicktabs.css":1,"sites\/all\/themes\/ice\/aggregator.css":1,"sites\/all\/themes\/ice\/block.css":1,"sites\/all\/themes\/ice\/book.css":1,"sites\/all\/themes\/ice\/color.css":1,"sites\/all\/themes\/ice\/comment.css":1,"sites\/all\/themes\/ice\/dashboard.css":1,"sites\/all\/themes\/ice\/dblog.css":1,"sites\/all\/themes\/ice\/field.css":1,"sites\/all\/themes\/ice\/field_ui.css":1,"sites\/all\/themes\/ice\/file.css":1,"sites\/all\/themes\/ice\/filter.css":1,"sites\/all\/themes\/ice\/forum.css":1,"sites\/all\/themes\/ice\/help.css":1,"sites\/all\/themes\/ice\/image.admin.css":1,"sites\/all\/themes\/ice\/image.css":1,"sites\/all\/themes\/ice\/locale.css":1,"sites\/all\/themes\/ice\/menu.css":1,"sites\/all\/themes\/ice\/node.css":1,"sites\/all\/themes\/ice\/openid.css":1,"sites\/all\/themes\/ice\/poll.css":1,"sites\/all\/themes\/ice\/profile.css":1,"sites\/all\/themes\/ice\/search.css":1,"sites\/all\/themes\/ice\/shortcut.admin.css":1,"sites\/all\/themes\/ice\/shortcut.css":1,"sites\/all\/themes\/ice\/simpletest.css":1,"sites\/all\/themes\/ice\/system.admin.css":1,"sites\/all\/themes\/ice\/system.maintenance.css":1,"sites\/all\/themes\/ice\/system.menus.css":1,"sites\/all\/themes\/ice\/system.theme.css":1,"sites\/all\/themes\/ice\/taxonomy.css":1,"sites\/all\/themes\/ice\/toolbar.css":1,"sites\/all\/themes\/ice\/tracker.css":1,"sites\/all\/themes\/ice\/update.css":1,"sites\/all\/themes\/ice\/user.css":1,"sites\/all\/themes\/clarin_nl\/styling\/css\/style.css":1,"sites\/all\/themes\/clarin_nl\/scripts\/vendor\/sooperfish\/sooperfish.css":1}},"colorbox":{"opacity":"0.85","current":"{current} of {total}","previous":"\u00ab Prev","next":"Next \u00bb","close":"Close","maxWidth":"98%","maxHeight":"98%","fixed":true,"mobiledetect":true,"mobiledevicewidth":"480px"},"googleanalytics":{"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":1}});
+//--><!]]>
+</script>
+</head>
+<body class="html front not-logged-in page-null page-null-front" >
+    <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+<!-- added -->
         <div style="background-color: #fff3cd; color: #664d03; padding: 10px 15px; text-align: center; border-bottom: 1px solid #ffecb5; font-family: sans-serif; font-size: 14px;">
-      <strong>Note: Archive of the CLARIN-NL website; content may not be up to date</strong>
+      <strong>Note: Archive of the old CLARIN-NL website. Content may not be up to date.</strong>
     </div>
-        <!--
-        <div id="div_top_hypers">
-            <ul id="ul_top_hypers">
-                <li>&#8227; <a href="CLARIN-NL-new.html">CLARIN-NL</a></li>
-                <li>&#8227; <a href="CLARIN-NL-about.html">About</a></li>
-                <li>&#8227; <a href="CLARIN-NL-people.html">CLARIN-NL People</a></li>
-                <li>&#8227; <a href="CLARIN-NL-centres.html">CLARIN-NL Centres</a></li>
-                <li>&#8227; <a href="CLARIN-NL-clariah-nl.html">CLARIAH-NL</a></li>
-                <li>&#8227; Archive</li>
-            </ul>
-        </div>
-        -->
-       <!-- link to archief at Utrecht; misschien alleen maar link en geen aparte pagina hier -->
-        <p><a href="https://clarin.nl/" target="_blank">CLARIN-NL archive</a>.</p>
-    </body>
+<!-- added -->
+  <div class="container-top mast">
+    
+  <section class="region region-up-top">
+    
+<nav id="block-menu-menu-secondary-menu" class="block block-menu">
+                  <header><h2 class="block-title">Secondary menu</h2></header>
+          
+    <ul class="menu"><li class="first leaf"><a href="node/134.html">Helpdesk</a></li>
+<li class="leaf"><a href="node/47.html">Working plans</a></li>
+<li class="leaf"><a href="node/147.html">Curation service</a></li>
+<li class="leaf"><a href="node/130.html">CLARIN centres</a></li>
+<li class="expanded"><a href="node/64.html">Varia</a><ul class="menu"><li class="first leaf"><a href="node/128.html">CLARIN Standards &amp; Best Practices</a></li>
+<li class="leaf"><a href="node/64.html">User Survey</a></li>
+<li class="leaf"><a href="node/72.html">Consortiumovereenkomst</a></li>
+<li class="leaf"><a href="node/43.html">Intellectual Property Rights</a></li>
+<li class="leaf"><a href="node/123.html">Netwerksubsidies</a></li>
+<li class="leaf"><a href="node/50.html">Travel Costs Reimbursement</a></li>
+<li class="leaf"><a href="node/401.html">CLARIN-NL logo</a></li>
+<li class="last leaf"><a href="node/402.html">Presentation prototypes</a></li>
+</ul></li>
+<li class="leaf"><a href="news.html">News</a></li>
+<li class="last leaf"><a href="contact.html">Contact</a></li>
+</ul></nav>
+  </section>
+
+    <header role="banner" class="masthead">
+      
+  <section class="region region-header">
+    
+<nav id="block-system-main-menu" class="block block-system block-menu">
+                  <header><h2 class="block-title">Main menu</h2></header>
+          
+    <ul class="menu"><li class="first expanded"><a href="calls.html">Calls</a><ul class="menu"><li class="first leaf"><a href="calls.html">Calls overview</a></li>
+<li class="leaf"><a href="node/375.html">Call 4, Closed Call</a></li>
+<li class="leaf"><a href="node/379.html">Call 4, Open Call</a></li>
+<li class="leaf"><a href="node/193.html">Call 3 Closed Call</a></li>
+<li class="leaf"><a href="node/192.html">Call 3 Open Call</a></li>
+<li class="leaf"><a href="node/162.html">Call 2</a></li>
+<li class="last leaf"><a href="node/70.html">Call 1</a></li>
+</ul></li>
+<li class="expanded"><a href="news.html">Media</a><ul class="menu"><li class="first leaf"><a href="node/403.html">CLARIN-NL Movies</a></li>
+<li class="leaf"><a href="node/404.html">Demonstrators and application websites</a></li>
+<li class="leaf"><a href="node/426.html">Educational materials</a></li>
+<li class="leaf"><a href="node/168.html">Papers and presentations 2009</a></li>
+<li class="leaf"><a href="node/167.html">Papers and presentations 2010</a></li>
+<li class="leaf"><a href="node/166.html">Papers and presentations 2011</a></li>
+<li class="leaf"><a href="node/160.html">Papers and Presentations 2012</a></li>
+<li class="leaf"><a href="node/1431.html">Papers and Presentations 2013</a></li>
+<li class="leaf"><a href="node/1959.html">Papers and Presentations 2014</a></li>
+<li class="leaf"><a href="node/2079.html">Papers and Presentations 2015</a></li>
+<li class="leaf"><a href="news.html">News</a></li>
+<li class="leaf"><a href="node/188.html">CLARIN-NL in the Press</a></li>
+<li class="leaf"><a href="node/82.html">Newsflash</a></li>
+<li class="leaf"><a href="node/85.html">Folders (NL)</a></li>
+<li class="last leaf"><a href="node/2108.html">Papers and Presentations 2016</a></li>
+</ul></li>
+<li class="leaf"><a href="events.html" title="">Events</a></li>
+<li class="leaf"><a href="showcases.html">Showcases</a></li>
+<li class="expanded"><a href="node/281.html">Projects</a><ul class="menu"><li class="first leaf"><a href="node/281.html" title="">Subprojects</a></li>
+<li class="leaf"><a href="node/120.html">Portefeuillehouders</a></li>
+<li class="leaf"><a href="node/138.html">Information for project participants</a></li>
+<li class="leaf"><a href="node/134.html">Helpdesk</a></li>
+<li class="collapsed"><a href="node/147.html">Curation</a></li>
+<li class="last leaf"><a href="node/76.html">CLARIN-Subprojects</a></li>
+</ul></li>
+<li class="collapsed"><a href="blog.html">Blog</a></li>
+<li class="last expanded"><a href="node/2.html">About</a><ul class="menu"><li class="first collapsed"><a href="category/board/board.html" title="">Governance</a></li>
+<li class="leaf"><a href="node/2.html">Welcome</a></li>
+<li class="leaf"><a href="node/3.html">Abstract</a></li>
+<li class="leaf"><a href="node/4.html">Samenvatting (NL)</a></li>
+<li class="leaf"><a href="category/board/board.html" title="Governance bodies of CLARIN-NL">Governance</a></li>
+<li class="leaf"><a href="node/1423.html">International</a></li>
+<li class="expanded"><a href="node/6.html">Organisation</a><ul class="menu"><li class="first leaf"><a href="node/6.html">Structure</a></li>
+<li class="leaf"><a href="node/382.html">Participants</a></li>
+<li class="last collapsed"><a href="node/383.html">Restricted areas</a></li>
+</ul></li>
+<li class="leaf"><a href="node/8.html">Acronyms</a></li>
+<li class="leaf"><a href="node/9.html">Related Projects</a></li>
+<li class="leaf"><a href="node/47.html">Working plans</a></li>
+<li class="last leaf"><a href="node/5.html">General Information</a></li>
+</ul></li>
+</ul></nav>
+  </section>
+              <a href="index-ori.html" title="Home" rel="home" class="logo block">
+          <img src="sites/all/themes/clarin_nl/logo-ori.png" alt="Home" />
+        </a>
+                      </header>
+
+    
+  <section class="region region-preblocks">
+    
+                  <header><h2 class="block-title">Welcome to CLARIN-NL</h2></header>
+          
+    <div class="entity entity-bean bean-content-block clearfix" about="/block/about-us" typeof="" style="width: 100%">
+
+  <div class="content">
+    
+  <div class="field-block-content">
+
+  
+</div>
+</div>
+<p>CLARIN-NL is the Dutch community for digital linguistic infrastructure, including language resources. CLARIN-NL is the Dutch part of the European infrastructure <a href="https://www.clarin.eu/">CLARIN-ERIC</a>. The national coordinator at CLARIN-ERIC is <a href="https://ivdnt.org/over-ons/medewerkers/carole-tiberius/">Carole Tiberius</a> (Dutch Language Institute/Leiden University). The deputy national coordinator is <a href="https://pure.knaw.nl/portal/en/persons/menzo-windhouwer">Menzo Windhouwer</a> (HuC/KNAW).</p>
+
+<p>All CLARIN-NL communication goes via our <a href="https://lists.clarin.eu/cgi-bin/mailman/listinfo/clarin-nl">mailing list</a>. Sign up for our <a href="https://lists.clarin.eu/cgi-bin/mailman/listinfo/clarin-nl">mailing list</a> if you want to stay tuned.</p>
+
+<p>CLARIN-NL is the result of several infrastructure projects: CLARIN-NL (2009-2015), CLARIAH-SEED (2013–2014), CLARIAH-CORE (2015–2018), CLARIAH+ (2019-2024), SSHOC-NL (2024-2028). The results of these projects are integrated into the CLARIAH website and accessible through the <a href="https://tools.clariah.nl/">CLARIAH Tools portal</a> and the <a href="https://www.ineo.tools/">INEO</a> portal.</p>
+
+<p>Consortium partners in these projects include Data Archiving and Networked Services (DANS), the Fryske Akademy, Huygens ING, the Institute for the Dutch Language, the International Institute of Social History, the Meertens Institute, the National Library, the Netherlands Institute for Sound and Vision, Free University Amsterdam (VU), Utrecht University, Radboud University Nijmegen, University of Groningen, Leiden University, University of Amsterdam (UvA).</p>
+
+<p>CLARIN B-centres (technical centres with extensive services to the scientific community)
+  <ul>
+    <li><a href="https://ivdnt.org/">Instituut voor de Nederlandse Taal</a> (Institute for the Dutch Language)</li>
+    <li><a href="https://www.mpi.nl/">Max Planck Institute for Psycholinguistics</a></li>
+    <li><a href="https://meertens.knaw.nl/">Meertens Institute</a></li>
+  </ul>
+</p>
+
+<p>
+CLARIN C-centres (technical centres)
+<ul>
+  <li><a href="https://dans.knaw.nl/nl/">Data Archiving and Networked Services</a> (DANS)</li>
+  <li><a href="https://www.ru.nl/en/cls/clst/about-clst">Radboud University Centre for Language and Speech Technology</a></li>
+  <li><a href="https://www.huygens.knaw.nl/">Huygens Institute</a></li>
+</ul>
+</p>
+<p>
+CLARIN K-centres (knowledge centres)
+<ul>
+  <li><a href="https://kdutch.ivdnt.org/wiki/K-Dutch">K-Dutch Knowledge Centre for Dutch at Institute for the Dutch Language</a></li>
+  <li><a href="https://ace.ruhosting.nl/">Radboud University Knowledge Centre for Atypical Communication Expertise (ACE)</a></li>
+</ul>
+  </p>
+
+   </div>
+  </div>
+</div>
+</article>
+  </section>
+
+    
+    
+              </div><!-- end .container-top -->
+
+  <div class="container-bottom mast">
+
+    
+        <footer class="footer">
+      <p>Copyright CLARIN-NL 2018</p>
+      <p class="footer-menu"><a href="contact.html">contact</a></p>
+    </footer>
+
+  </div><!-- end .container-bottom -->
+  </body>
 </html>
